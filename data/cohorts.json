@@ -1,0 +1,9 @@
+[ {
+  "getCourses" : null,
+  "name" : "aa",
+  "students" : null,
+  "major" : "swe",
+  "id" : 1234,
+  "courses" : null,
+  "studying" : true
+} ]
