@@ -476,7 +476,7 @@ public class SchedulerApp extends Application {
         addButton.setOnAction(event -> {
             String name     = nameField.getText().trim();
             String email    = emailField.getText().trim();
-            Positions position = Positions.valueOf(positionField.getText().trim());
+            Positions position = Positions.valueOf(positionField.getText().toUpperCase().trim());
             if (name.isEmpty() || email.isEmpty() || position.name().isEmpty()) {
                 showError("Name, email, and position are required."); return;
             }

@@ -24,7 +24,7 @@ public class StaffManage implements CRUD {
         email = Scheduler.checkAndGetValidEmail(email);
 
         System.out.print("Enter Staff position: ");
-        Positions position = Positions.valueOf(inputReader.readLine());
+        Positions position = Positions.valueOf(inputReader.readLine().toUpperCase());
 
         while (!StaffPositionChecker.isValid(String.valueOf(position))) {
             System.out.print("Enter Staff position: ");

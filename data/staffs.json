@@ -4,28 +4,4 @@
   "email" : "S@gmail.com",
   "salary" : 1.0,
   "position" : "SECURITY"
-}, {
-  "name" : "12",
-  "age" : 123,
-  "email" : "a@gmail.com",
-  "salary" : 1.0,
-  "position" : "SECURITY"
-}, {
-  "name" : "1",
-  "age" : 1,
-  "email" : "a@gmail.com",
-  "salary" : 1.0,
-  "position" : "SECURITY"
-}, {
-  "name" : "1",
-  "age" : 1,
-  "email" : "a@gmail.com",
-  "salary" : 1.0,
-  "position" : "SECURITY"
-}, {
-  "name" : "1",
-  "age" : 4,
-  "email" : "a@gmail.com",
-  "salary" : 1.0,
-  "position" : "SECURITY"
 } ]
