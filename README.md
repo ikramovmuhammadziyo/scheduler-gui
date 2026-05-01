@@ -1,5 +1,14 @@
 # Scheduler GUI
 
+## Run (JavaFX)
+Use Maven to launch the GUI:
+
+```bash
+./mvnw javafx:run
+```
+
+Default password: `1234`.
+
 ## Data persistence
 This app stores data as JSON files in the `data/` folder by default.
 
@@ -19,4 +28,3 @@ Run the persistence smoke test with Maven:
 ```
 ./mvnw test
 ```
-

@@ -6,4 +6,12 @@
   "id" : 1234,
   "courses" : null,
   "studying" : true
+}, {
+  "getCourses" : null,
+  "name" : "123",
+  "students" : null,
+  "major" : "swe",
+  "id" : 2131,
+  "courses" : null,
+  "studying" : true
 } ]
