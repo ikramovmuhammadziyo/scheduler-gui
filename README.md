@@ -28,3 +28,4 @@ Run the persistence smoke test with Maven:
 ```
 ./mvnw test
 ```
+# scheduler-gui
