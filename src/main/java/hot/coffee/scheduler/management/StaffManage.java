@@ -1,6 +1,7 @@
 package hot.coffee.scheduler.management;
 
 import hot.coffee.scheduler.app.Scheduler;
+import hot.coffee.scheduler.enums.Positions;
 import hot.coffee.scheduler.model.OtherStaff;
 import hot.coffee.scheduler.model.University;
 import hot.coffee.scheduler.util.InputReader;
@@ -23,11 +24,11 @@ public class StaffManage implements CRUD {
         email = Scheduler.checkAndGetValidEmail(email);
 
         System.out.print("Enter Staff position: ");
-        String position = inputReader.readLine();
+        Positions position = Positions.valueOf(inputReader.readLine());
 
-        while (!StaffPositionChecker.isValid(position)) {
+        while (!StaffPositionChecker.isValid(String.valueOf(position))) {
             System.out.print("Enter Staff position: ");
-            position = inputReader.readLine();
+            position = Positions.valueOf(inputReader.readLine().toLowerCase());
         }
 
         System.out.print("Enter Staff salary: ");
@@ -35,7 +36,7 @@ public class StaffManage implements CRUD {
 
         OtherStaff staff = new OtherStaff();
         staff.setName(name);
-        staff.setPosition(position);
+        staff.setPosition(Positions.valueOf(position.toString().toUpperCase()));
         staff.setEmail(email);
         staff.setAge(age);
         staff.setSalary(salary);

@@ -1,6 +1,6 @@
 [ {
-  "capacity" : 34,
-  "number" : 123,
+  "capacity" : 30,
+  "number" : 101,
   "busy" : false,
-  "description" : "aaa"
+  "description" : "Lab"
 } ]
